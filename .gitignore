@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache artifacts
+__pycache__/
+*.py[cod]
